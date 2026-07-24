@@ -1560,7 +1560,7 @@ The <code>netlify.toml</code> in the <b>FRONTEND</b> folder already handles SPA 
 
 <div style="border:1px solid #d0d7de;padding:25px;border-radius:12px;background-color:#f6f8fa;max-width:750px;">
 
-<h3 style="margin-top:0;color:#6f42c1;">👨‍💻 Aman Gupta</h3>
+<h3 style="margin-top:0;color:#6f42c1;">👨‍💻 Team Research Radiance</h3>
 
 <p style="font-size:15px;">
 <b>Full-Stack Developer</b> | MERN Stack | AI-Powered Web Applications
@@ -1582,27 +1582,6 @@ Creator of <b>MaaCare</b>, a maternal healthcare platform connecting mothers, do
 <td style="padding:8px;font-weight:bold;">📧 Email</td>
 <td style="padding:8px;">
 <a href="mailto:ag0567688@gmail.com">ag0567688@gmail.com</a>
-</td>
-</tr>
-
-<tr>
-<td style="padding:8px;font-weight:bold;">💼 LinkedIn</td>
-<td style="padding:8px;">
-<a href="https://linkedin.com/in/amangupta9454">linkedin.com/in/amangupta9454</a>
-</td>
-</tr>
-
-<tr>
-<td style="padding:8px;font-weight:bold;">🐙 GitHub</td>
-<td style="padding:8px;">
-<a href="https://github.com/amangupta9454">github.com/amangupta9454</a>
-</td>
-</tr>
-
-<tr>
-<td style="padding:8px;font-weight:bold;">🌐 Portfolio</td>
-<td style="padding:8px;">
-<a href="http://gupta-aman-portfolio.netlify.app/">gupta-aman-portfolio.netlify.app</a>
 </td>
 </tr>
 
